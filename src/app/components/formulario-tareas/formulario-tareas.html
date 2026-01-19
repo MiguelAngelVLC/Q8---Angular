@@ -1,0 +1,71 @@
+
+<div class="form-container">
+  <h2>Crea una nueva tarea</h2>
+
+  <form>
+    <div class="form-group">
+      <label>Nombre tarea:</label>
+      <input type="text">
+    </div>
+
+    <div class="form-group">
+      <label>Fecha inicio</label>
+      <div class="input-icon">
+        <input type="date">
+        <span class="icon">📅</span>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label>Fecha fin</label>
+      <div class="input-icon">
+        <input type="date">
+        <span class="icon">📅</span>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label>Prioridad</label>
+      <div class="priority">
+        <label>
+          <input type="radio" name="priority">
+          <span class="box high"></span>
+          Alta
+        </label>
+
+        <label>
+          <input type="radio" name="priority">
+          <span class="box medium"></span>
+          Media
+        </label>
+
+        <label>
+          <input type="radio" name="priority">
+          <span class="box low"></span>
+          Baja
+        </label>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label>Estado</label>
+      <select>
+        <option>Seleccionar</option>
+        <option>Pendiente</option>
+        <option>En progreso</option>
+        <option>Finalizada</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label>Descripción</label>
+      <textarea rows="4"></textarea>
+    </div>
+
+    <div class="buttons">
+      <button type="submit" class="btn primary">Crear</button>
+      <button type="reset" class="btn secondary">Limpiar</button>
+    </div>
+  </form>
+</div>
+

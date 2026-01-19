@@ -1,1 +1,119 @@
 /* You can add global styles to this file, and also import other style files */
+
+/* Aunque algunos de estos estilos se podrian haber introducido en el archivo de estilos de componente como el de cabecera, los dejo aqui. */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.logo-titulo {
+    background-color: #0d6efd;
+    color: white;
+    padding: 1rem;
+    
+    display: flex;
+    justify-content: space-between;    /* separa los bloques */
+    align-items: center;               /* centra verticalmente */
+    height: 100px;
+}
+
+.logo-titulo h1 {
+    font-size: 4rem;
+}
+
+.logo {
+    height: 100px;
+    margin-left: 100px;
+}
+
+.usuario {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    margin-right: 3%;
+}   
+
+.icono-usuario {
+    height: 100px;
+}
+
+.usuario h2 {
+    font-size: 1.5rem;
+    font-style: italic;
+} 
+
+.nav {
+    background-color: #212529;
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.btn {
+    background: rgb(146, 190, 255);
+    color: black;
+    border-radius: 10px;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.contenido-inicio {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 2rem;
+    margin-left: 2rem;
+    margin-right: 2rem;
+
+}
+
+.listado-tareas {
+    text-align: center;
+    font-size: 2rem;
+    margin-top: 1rem;
+}
+
+.tasks {
+    width: 60vw;
+    border: 1px solid #212529;
+    height: 50vh;
+}
+
+.task {
+    border: 1px solid #ccc;
+    padding: 1rem;
+    margin: 0.5rem;
+}
+
+.cita {
+    font-size: 1.5rem;
+    font-style: italic;
+    text-align: center;
+    margin-top: 2rem;
+} 
+
+.tarjetas-container {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    margin-top: 2rem;
+    margin-bottom: 10rem;
+}
+
+.footer {
+    background-color: #212529;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    position: fixed;
+    bottom: 0;
+    width: 100%; 
+} 
+
